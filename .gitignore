@@ -1,0 +1,41 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.log
+*.pdb
+*.cache
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ASP.NET static assets
+wwwroot/
+*.staticwebassets.*
+
+# NuGet
+*.nupkg
+*.nuget.*
+
+# Runtime config
+*.runtimeconfig.json
+*.deps.json
+
+# Others
+*.csproj.nuget.*
+*.g.props
+*.g.targets
+*.tmp
+*.bak
+*.swp
