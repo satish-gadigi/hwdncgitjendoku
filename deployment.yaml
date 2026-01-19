@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: my-aspnet-app-hwdncgitjenkub
+spec:
+  replicas: 2  # Number of pod replicas
+  selector:
+    matchLabels:
+      app: my-aspnet-app-hwdncgitjenkub
+  template:
+    metadata:
+      labels:
+        app: my-aspnet-app-hwdncgitjenkub
+    spec:
+      containers:
+      - name: my-aspnet-app-hwdncgitjenkub
+        image: acrsatishri.azurecr.io/app-hwdncgitjenkub:latest 
+        ports:
+        - containerPort: 8080
+        env:
+        - name: ASPNETCORE_ENVIRONMENT
+          value: Productio
+      imagePullSecrets:
+      - name: acr-secret  
+
+
+
