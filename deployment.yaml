@@ -19,7 +19,7 @@ spec:
         - containerPort: 8080
         env:
         - name: ASPNETCORE_ENVIRONMENT
-          value: Productio
+          value: Production
       imagePullSecrets:
       - name: acr-secret  
 
